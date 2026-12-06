@@ -1,0 +1,12 @@
+[package]
+name = "civic-organelle"
+version = "0.1.0"
+edition = "2021"
+description = "Civic OS follow-up: typed binding between civic-core Capability values and the estate organelle-host — scoped, expiring, tenant-bound host grants minted per invocation"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+civic-core = { path = "../civic-core" }
+organelle-host = { workspace = true }
+organelle-manifest = { workspace = true }

@@ -1,0 +1,129 @@
+{
+  "as_of_ledger_timestamp": "2026-11-24T19:52:01Z",
+  "blog_facts": {
+    "disproven": 2,
+    "proven_resolved": 32,
+    "proven_unresolved": 0,
+    "unknown": 5
+  },
+  "conversion_ratio": "UNKNOWN (denominator is source LOC)",
+  "crates": {
+    "civic-core": {
+      "src_loc": 12659,
+      "test_functions": 3,
+      "test_loc": 0
+    },
+    "civic-host": {
+      "src_loc": 2493,
+      "test_functions": 27,
+      "test_loc": 3171
+    },
+    "civic-organelle": {
+      "src_loc": 530,
+      "test_functions": 13,
+      "test_loc": 607
+    },
+    "civic-project": {
+      "src_loc": 848,
+      "test_functions": 5,
+      "test_loc": 729
+    },
+    "civic-skin": {
+      "src_loc": 409,
+      "test_functions": 5,
+      "test_loc": 598
+    },
+    "civic-store": {
+      "src_loc": 3309,
+      "test_functions": 120,
+      "test_loc": 13973
+    },
+    "civic-tools": {
+      "src_loc": 3343,
+      "test_functions": 25,
+      "test_loc": 4421
+    }
+  },
+  "git_commits": 137,
+  "head": "aa36f6d",
+  "ledger_receipts_by_actor": {
+    "followup10-completion-lane-invite-repair": 3,
+    "followup11-lane-skin": 4,
+    "followup12-lane-lock-time": 3,
+    "followup13-lane-report-refresh": 4,
+    "followup14-lane-serve-mesh": 3,
+    "followup15-record-completion-lane-hosted-skin": 3,
+    "followup16-lane-two-clocks": 4,
+    "followup17-lane-peer-revocation": 3,
+    "followup18-completion-lane-export-pagination": 3,
+    "followup19-combined-opening": 3,
+    "followup2-lane-cli": 3,
+    "followup20-lane-pagination-load": 3,
+    "followup21-serve-organelles": 3,
+    "followup22-lane-hosted-unpair": 3,
+    "followup23-lane-serve-sync": 3,
+    "followup24-lane-report-refresh": 3,
+    "followup3-organelle-binding": 2,
+    "followup4-host-organelle-wiring": 2,
+    "followup5-lane-tenant-lifecycle": 3,
+    "followup6-lane-relationships": 3,
+    "followup7-completion-lane": 3,
+    "followup8-lane-load": 3,
+    "followup9-lane-mesh-pair": 4,
+    "headcheck-lane-clean-export": 2,
+    "hr2a-fix-lane": 2,
+    "lockfile-commit-lane": 2,
+    "lockfile-repair-lane": 2,
+    "phase0-lane1-source-census": 6,
+    "phase0-lane2-domain-autopsy": 59,
+    "phase0-lane3-security-autopsy": 11,
+    "phase0-lane4-organelle-inventory": 21,
+    "phase1-lane-tenancy-identity": 17,
+    "phase10-lane-mesh": 4,
+    "phase11-lane-projection": 5,
+    "phase12-lane-review": 6,
+    "phase2-lane-work-orders": 7,
+    "phase3-lane-events": 6,
+    "phase4-lane-resources": 5,
+    "phase5-lane-forms": 5,
+    "phase6-lane-messaging": 5,
+    "phase7-lane-content": 5,
+    "phase8-lane-hosted": 4,
+    "phase9-lane-local": 4
+  },
+  "ledger_receipts_by_type": {
+    "?": 3,
+    "ADAPTER_CREATED": 17,
+    "BENCHMARK_RUN": 1,
+    "COMMAND_DEFINED": 9,
+    "COMMIT_CREATED": 44,
+    "DECISION_RECORDED": 9,
+    "DOMAIN_CONCEPT_IDENTIFIED": 52,
+    "DOMAIN_CONCEPT_REJECTED": 6,
+    "HOSTILE_REVIEW_FINDING": 1,
+    "ORGANELLE_MATCHED": 19,
+    "ORGANELLE_MISSING": 3,
+    "POLICY_DEFINED": 1,
+    "PRIMITIVE_EXTRACTED": 15,
+    "SECURITY_FAULT_ELIMINATED": 11,
+    "SECURITY_FIX": 1,
+    "SOURCE_INSPECTED": 18,
+    "TEST_PASSED": 37,
+    "TEST_WRITTEN": 2
+  },
+  "ledger_receipts_total": 249,
+  "security_transformation_states": {
+    "ST-01": "PROVEN",
+    "ST-02": "PROVEN",
+    "ST-03": "PROVEN",
+    "ST-04": "PROVEN",
+    "ST-05": "PROVEN",
+    "ST-07": "PROVEN",
+    "ST-08": "PROVEN",
+    "ST-09": "PROVEN"
+  },
+  "source_loc": "UNKNOWN (source repository dark since Phase 0 census; never measured, never estimated)",
+  "total_src_loc": 23591,
+  "total_test_functions_static_count": 198,
+  "total_test_loc": 23499
+}

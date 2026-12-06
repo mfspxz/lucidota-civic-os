@@ -1,0 +1,14 @@
+[package]
+name = "civic-skin"
+version = "0.1.0"
+edition = "2021"
+description = "Civic OS follow-up 11: a rendered skin over civic-project projections — one static, self-contained HTML page rendered from a CommunityView + RadioStream snapshot. The crate's only dependency is the read-side projection crate; the page it emits carries no mutation surface."
+
+[dependencies]
+civic-project = { path = "../civic-project" }
+
+[dev-dependencies]
+civic-core = { path = "../civic-core" }
+civic-store = { path = "../civic-store" }
+organelle-manifest = { workspace = true }
+serde_json = { workspace = true }
